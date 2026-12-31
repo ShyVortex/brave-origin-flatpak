@@ -110,13 +110,13 @@ modules:
       - install -Dm 644 -t /app/share/metainfo io.github.shyvortex.BraveOrigin.metainfo.xml
     sources:
       - type: file
-        url: https://github.com/brave/brave-browser/releases/download/v1.102.73/brave-origin-1.102.73-linux-amd64.zip
-        sha256: 49971e3e267739d0b509d7a8eedf5427aa04f78d9bc00a52adc8f9cc1b672e1c
+        url: https://github.com/brave/brave-browser/releases/download/v1.102.74/brave-origin-1.102.74-linux-amd64.zip
+        sha256: 07016faae6bc90a716c01edef20ecc3a3c1d5a1b99bb9a7ce48c908c31c703b7
         dest-filename: brave.zip
         only-arches: [x86_64]
       - type: file
-        url: https://github.com/brave/brave-browser/releases/download/v1.102.73/brave-origin-1.102.73-linux-arm64.zip
-        sha256: df93f7bfdb30f59256c5b58b69fe0dc908003f08c7de8a296f18c8042f8cdf7e
+        url: https://github.com/brave/brave-browser/releases/download/v1.102.74/brave-origin-1.102.74-linux-arm64.zip
+        sha256: e886b5f9806f0f55c5c66c91406d468ab6450d29956b3d94714ecb06a0beaafa
         dest-filename: brave.zip
         only-arches: [aarch64]
       - type: file
